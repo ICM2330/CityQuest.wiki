@@ -1,6 +1,6 @@
 <div align="center">
 
-# **WELCOME TO THE CITYQUEST WIKI!**
+# **[ WELCOME TO THE CITYQUEST WIKI! ]**
 
 ## 1. INTRODUCTION
 <h3> Are you ready to explore the exciting urban art scene in the vibrant city of Bogotá? Our app offers you the opportunity to immerse yourself in a unique cultural journey, where you can discover key points of urban art, graffiti, statues, and other artistic expressions that beautify the streets of the Colombian capital. </h3>
