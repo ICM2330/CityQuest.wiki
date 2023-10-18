@@ -23,7 +23,7 @@
 <br>
 
 ## 5. CLASS DIAGRAM
-![Model Class Diagram](https://github.com/ICM2330/CityQuest/assets/87038591/3d04670b-dc27-4670-9512-761c3e9e1625)
+![Entrega#3_Canvza_CasosDeUso_DiagramaClases-CityQuest](https://github.com/ICM2330/CityQuest/assets/87038591/67901fd5-8cc6-4157-b995-fbd317b302db)
 
 <br>
 
