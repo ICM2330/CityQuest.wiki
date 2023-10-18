@@ -29,6 +29,7 @@
 
 
 ## 6. FINAL MOCKUPS
+https://www.figma.com/file/gqwpLY4PghlzqKw2XUHMlM/Mockups-CityQuest?type=design&node-id=0%3A1&mode=design&t=jnNX42VtOxxqxsuY-1
 
 <br>
 
